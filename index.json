@@ -1,0 +1,20 @@
+{
+  "plugins": [
+    {
+      "id": "phone-camera",
+      "name": "手机拍摄",
+      "version": "1.2.0",
+      "icon": "📷",
+      "description": "打开手机自研相机拍照/录像，拍完放电脑输入框（不自动发送）",
+      "url": "packages/phone-camera-1.2.0.zip",
+      "sha256": "4d9eb1b0e4f53fdfe4a8d6c6805e71055d8b58a05f3b7db5a8c0c65898a59261",
+      "min_pc_version": "1.0.0",
+      "permissions": [
+        "media",
+        "window",
+        "clipboard",
+        "input"
+      ]
+    }
+  ]
+}
