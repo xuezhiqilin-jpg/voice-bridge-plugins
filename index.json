@@ -3,11 +3,11 @@
     {
       "id": "phone-camera",
       "name": "手机拍摄",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "icon": "📷",
       "description": "打开手机自研相机拍照/录像，有输入框就放进输入框，没有输入框就复制到剪贴板（不自动发送）",
-      "url": "packages/phone-camera-1.2.1.zip",
-      "sha256": "a3197362af7ebe207913fad8bc04b87209b721c1971bdb9f11340cf656ed3087",
+      "url": "packages/phone-camera-1.2.2.zip",
+      "sha256": "46a386a9b54d852a4d96584a11efa2e1787db9753bb9eb10fab1afc993edc7f2",
       "min_pc_version": "1.0.0",
       "permissions": [
         "media",
