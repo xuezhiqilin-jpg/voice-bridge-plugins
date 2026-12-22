@@ -27,7 +27,7 @@
       "entry": "com.qaq.voicebridge.plugins.gyro.GyroMousePlugin",
       "min_app_version": "0.4.0",
       "url": "packages/gyro-mouse-1.0.0.zip",
-      "sha256": "4840301645a1f3003ca06db8d8d6f7f5744a9b5e4e2c555f794e55595d79b305",
+      "sha256": "bbc585c34a4c248e7eed7007237b61b50ef4f7622b6ef9f07720fb68d2fa88bc",
       "permissions": [
         "input"
       ]
@@ -42,10 +42,26 @@
       "entry": "com.qaq.voicebridge.plugins.live.LiveViewPlugin",
       "min_app_version": "0.4.0",
       "url": "packages/live-view-1.0.1.zip",
-      "sha256": "600f529ad298e915e16240b18d751a7ebd12e4935a32cad237d7c0e637838486",
+      "sha256": "c4678ea0a327f0a94c656fc3709a476ddf2577f0cfef1a36825b443b15484c6c",
       "permissions": [
         "window",
         "input"
+      ]
+    },
+    {
+      "id": "quick-actions",
+      "name": "快捷动作",
+      "version": "1.0.0",
+      "platform": "phone",
+      "icon": "⚡",
+      "description": "长按窗口卡片两侧，按当前软件弹出快捷动作",
+      "entry": "com.qaq.voicebridge.plugins.quick.QuickActionsPlugin",
+      "min_app_version": "0.6.0",
+      "url": "packages/quick-actions-1.0.0.zip",
+      "sha256": "8a3cf524f4340c5f15901cb506f8ff5ba40767b576128e4dabf32a564c36feba",
+      "permissions": [
+        "input",
+        "window"
       ]
     }
   ]
