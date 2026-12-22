@@ -8,7 +8,7 @@
       "icon": "📷",
       "description": "打开手机自研相机拍照/录像，有输入框就放进输入框，没有输入框就复制到剪贴板（不自动发送）",
       "url": "packages/phone-camera-1.2.2.zip",
-      "sha256": "5215580572a60d8d4b4c4032bb814daff6d9bd6e57f8198a8e4e5eca7880a407",
+      "sha256": "1368b3c3ddc74f4845e39a539b73a3a97fdadf65fdb2bcb1a2ff24caf93b486a",
       "min_pc_version": "1.0.0",
       "permissions": [
         "media",
@@ -27,7 +27,7 @@
       "entry": "com.qaq.voicebridge.plugins.gyro.GyroMousePlugin",
       "min_app_version": "0.4.0",
       "url": "packages/gyro-mouse-1.0.0.zip",
-      "sha256": "bbc585c34a4c248e7eed7007237b61b50ef4f7622b6ef9f07720fb68d2fa88bc",
+      "sha256": "55d24c2a0767679e80f9ed1648972c0417d316ec4b5aef17d658aa3843a62622",
       "permissions": [
         "input"
       ]
@@ -42,7 +42,7 @@
       "entry": "com.qaq.voicebridge.plugins.live.LiveViewPlugin",
       "min_app_version": "0.4.0",
       "url": "packages/live-view-1.0.1.zip",
-      "sha256": "c4678ea0a327f0a94c656fc3709a476ddf2577f0cfef1a36825b443b15484c6c",
+      "sha256": "e8d9208868377fd17cf741295c710761e2a4e54df9f2b689fc2910bd175342b3",
       "permissions": [
         "window",
         "input"
@@ -58,7 +58,7 @@
       "entry": "com.qaq.voicebridge.plugins.quick.QuickActionsPlugin",
       "min_app_version": "0.6.0",
       "url": "packages/quick-actions-1.0.0.zip",
-      "sha256": "8a3cf524f4340c5f15901cb506f8ff5ba40767b576128e4dabf32a564c36feba",
+      "sha256": "27f5c0afc0f249eea73f48d30581a77247c0e855f44fb40090cc1b16a746bcd3",
       "permissions": [
         "input",
         "window"
