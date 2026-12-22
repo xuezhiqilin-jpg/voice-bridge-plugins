@@ -35,14 +35,14 @@
     {
       "id": "live-view",
       "name": "实时画面",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "platform": "phone",
       "icon": "🖥️",
       "description": "在手机上查看并触控电脑当前软件窗口",
       "entry": "com.qaq.voicebridge.plugins.live.LiveViewPlugin",
-      "min_app_version": "0.4.0",
-      "url": "packages/live-view-1.0.1.zip",
-      "sha256": "a98636aee4ca2d557145cb1847073d13b774be69f7f997a11d6b37ec07fbf98d",
+      "min_app_version": "0.6.1",
+      "url": "packages/live-view-1.0.2.zip",
+      "sha256": "aafcedfc51b75dc647318f7a23b0a60f1809489fe4b944a4111147aebab08174",
       "permissions": [
         "window",
         "input"
