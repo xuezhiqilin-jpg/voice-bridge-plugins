@@ -4,6 +4,7 @@
       "id": "phone-camera",
       "name": "手机拍摄",
       "version": "1.2.2",
+      "platform": "pc",
       "icon": "📷",
       "description": "打开手机自研相机拍照/录像，有输入框就放进输入框，没有输入框就复制到剪贴板（不自动发送）",
       "url": "packages/phone-camera-1.2.2.zip",
@@ -13,6 +14,37 @@
         "media",
         "window",
         "clipboard",
+        "input"
+      ]
+    },
+    {
+      "id": "gyro-mouse",
+      "name": "陀螺仪鼠标",
+      "version": "1.0.0",
+      "platform": "phone",
+      "icon": "🎯",
+      "description": "手机指向控制电脑鼠标，音量键模拟左右键",
+      "entry": "com.qaq.voicebridge.plugins.gyro.GyroMousePlugin",
+      "min_app_version": "0.4.0",
+      "url": "packages/gyro-mouse-1.0.0.zip",
+      "sha256": "12303c708e90207f00a4103de54c66bc255aab80390f8661b9ce463fe21e8d7b",
+      "permissions": [
+        "input"
+      ]
+    },
+    {
+      "id": "live-view",
+      "name": "实时画面",
+      "version": "1.0.0",
+      "platform": "phone",
+      "icon": "🖥️",
+      "description": "在手机上查看并触控电脑当前软件窗口",
+      "entry": "com.qaq.voicebridge.plugins.live.LiveViewPlugin",
+      "min_app_version": "0.4.0",
+      "url": "packages/live-view-1.0.0.zip",
+      "sha256": "f0bf9dcc37fc3883ea20c1ac3285152ab1820ddd107c11dd2d41690a48e91af8",
+      "permissions": [
+        "window",
         "input"
       ]
     }
