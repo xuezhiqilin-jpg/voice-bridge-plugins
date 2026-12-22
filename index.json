@@ -8,7 +8,7 @@
       "icon": "📷",
       "description": "打开手机自研相机拍照/录像，有输入框就放进输入框，没有输入框就复制到剪贴板（不自动发送）",
       "url": "packages/phone-camera-1.2.2.zip",
-      "sha256": "46a386a9b54d852a4d96584a11efa2e1787db9753bb9eb10fab1afc993edc7f2",
+      "sha256": "5215580572a60d8d4b4c4032bb814daff6d9bd6e57f8198a8e4e5eca7880a407",
       "min_pc_version": "1.0.0",
       "permissions": [
         "media",
@@ -27,7 +27,7 @@
       "entry": "com.qaq.voicebridge.plugins.gyro.GyroMousePlugin",
       "min_app_version": "0.4.0",
       "url": "packages/gyro-mouse-1.0.0.zip",
-      "sha256": "12303c708e90207f00a4103de54c66bc255aab80390f8661b9ce463fe21e8d7b",
+      "sha256": "4840301645a1f3003ca06db8d8d6f7f5744a9b5e4e2c555f794e55595d79b305",
       "permissions": [
         "input"
       ]
@@ -35,14 +35,14 @@
     {
       "id": "live-view",
       "name": "实时画面",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "platform": "phone",
       "icon": "🖥️",
       "description": "在手机上查看并触控电脑当前软件窗口",
       "entry": "com.qaq.voicebridge.plugins.live.LiveViewPlugin",
       "min_app_version": "0.4.0",
-      "url": "packages/live-view-1.0.0.zip",
-      "sha256": "f0bf9dcc37fc3883ea20c1ac3285152ab1820ddd107c11dd2d41690a48e91af8",
+      "url": "packages/live-view-1.0.1.zip",
+      "sha256": "600f529ad298e915e16240b18d751a7ebd12e4935a32cad237d7c0e637838486",
       "permissions": [
         "window",
         "input"
