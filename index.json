@@ -35,14 +35,14 @@
     {
       "id": "gyro-mouse",
       "name": "陀螺仪鼠标",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "platform": "phone",
       "icon": "🎯",
       "description": "手机指向控制电脑鼠标，音量键模拟左右键",
       "entry": "com.qaq.voicebridge.plugins.gyro.GyroMousePlugin",
       "min_app_version": "0.4.0",
-      "url": "packages/gyro-mouse-1.0.1.zip",
-      "sha256": "e619e9e0c7acae04c748e489eabf92814ae9a95a534dff4515c55e1714b76fa5",
+      "url": "packages/gyro-mouse-1.0.2.zip",
+      "sha256": "fe2970d3eb0dc3a6bbc7b384425cb1fb01307a34c22fa88fd37575451a0970ee",
       "permissions": [
         "input"
       ]
@@ -50,14 +50,14 @@
     {
       "id": "live-view",
       "name": "实时画面",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "platform": "phone",
       "icon": "🖥️",
       "description": "在手机上查看并触控电脑当前软件窗口",
       "entry": "com.qaq.voicebridge.plugins.live.LiveViewPlugin",
       "min_app_version": "0.6.1",
-      "url": "packages/live-view-1.0.4.zip",
-      "sha256": "b1d3fce453f512a600e55eba0a9796cbfc183232cd3f1ac10435f9fa1c5eb3c6",
+      "url": "packages/live-view-1.0.5.zip",
+      "sha256": "4d180bc586e7a64ce0c3326c0d981e3b803aefa4d1f9d06d2913ccc2c85f5d3a",
       "permissions": [
         "window",
         "input"
@@ -66,14 +66,14 @@
     {
       "id": "phone-camera",
       "name": "手机拍摄",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "platform": "phone",
       "icon": "📷",
       "description": "用手机拍照或录像，发送到电脑当前窗口",
       "entry": "com.qaq.voicebridge.plugins.camera.PhoneCameraPlugin",
       "min_app_version": "0.6.1",
-      "url": "packages/phone-camera-1.0.0.zip",
-      "sha256": "81a46ca320efd810ffdbc790c8e6376cb4e6523b4e160ebf3da5c741fe5e6c29",
+      "url": "packages/phone-camera-1.0.1.zip",
+      "sha256": "88e8c47f666cbb3084911e79b5905cb2d49db691ed7f78819baa29a5e7a6e33d",
       "permissions": [
         "camera",
         "microphone"

@@ -1,0 +1,13 @@
+{
+  "version_code": 21,
+  "version_name": "0.8.0",
+  "url": "releases/android/voice-bridge-android-0.8.0-42f2dfa2.apk",
+  "sha256": "42f2dfa21c4f02eaeba66fc7ba9d439c79b296d544ffb45ede261a419ed6ac63",
+  "notes": "新增：\n- 手机麦克风上屏设为默认，支持修改触发按键和按住/点击说话\n- 首次连接支持 6 位配对码，新增首次使用引导与连接诊断\n- 手机拍摄拆分为独立手机插件，插件页支持下载、开关与删除\n优化：\n- Windows 电脑端迁移为 Rust 原生内核，发布包解压即用\n- 设置页按模块重新整理，正式版只保留常用开关\n- 实时语音输入合并草稿并缩短发送间隔，输入更跟手\n修复：\n- 修复卡片、菜单空指针崩溃与快速切窗口、实时输入的回退问题\n注意：\n- 旧版 Windows Python 后端已移除，Windows 请使用新版发布包；macOS 继续使用原后端\n- 手机麦克风首次使用需允许管理员授权并安装 VB-Audio Virtual Cable",
+  "source_base": "https://raw.githubusercontent.com/xuezhiqilin-jpg/voice-bridge-plugins/main",
+  "mirrors": [
+    "https://gh-proxy.com/",
+    "https://ghfast.top/"
+  ],
+  "download_order": "mirrors_first_then_source"
+}
