@@ -1,14 +1,29 @@
 {
   "plugins": [
     {
+      "id": "live-view",
+      "name": "实时画面（电脑端）",
+      "version": "1.0.3",
+      "platform": "pc",
+      "icon": "🖥️",
+      "description": "抓取电脑当前窗口画面推给手机，并接收手机上的触控和滚动操作",
+      "url": "packages/live-view-1.0.3.zip",
+      "sha256": "c5fb18fcf307d9f878b56800da4a36b14b8a05d5f12338c0075e8f44b521643d",
+      "min_pc_version": "1.0.0",
+      "permissions": [
+        "window",
+        "input"
+      ]
+    },
+    {
       "id": "phone-camera",
-      "name": "手机拍摄",
-      "version": "1.2.2",
+      "name": "手机拍摄（电脑端）",
+      "version": "1.3.2",
       "platform": "pc",
       "icon": "📷",
-      "description": "打开手机自研相机拍照/录像，有输入框就放进输入框，没有输入框就复制到剪贴板（不自动发送）",
-      "url": "packages/phone-camera-1.2.2.zip",
-      "sha256": "1368b3c3ddc74f4845e39a539b73a3a97fdadf65fdb2bcb1a2ff24caf93b486a",
+      "description": "接收手机拍摄的照片和视频，放进电脑输入框（不自动发送）",
+      "url": "packages/phone-camera-1.3.2.zip",
+      "sha256": "c4d0f8997939ffa0442404f0de29cd8d352b2d911653c7eee2f4ec2516efe97c",
       "min_pc_version": "1.0.0",
       "permissions": [
         "media",
@@ -20,14 +35,14 @@
     {
       "id": "gyro-mouse",
       "name": "陀螺仪鼠标",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "platform": "phone",
       "icon": "🎯",
       "description": "手机指向控制电脑鼠标，音量键模拟左右键",
       "entry": "com.qaq.voicebridge.plugins.gyro.GyroMousePlugin",
       "min_app_version": "0.4.0",
-      "url": "packages/gyro-mouse-1.0.0.zip",
-      "sha256": "952ea38318d413afe4acfe141540eff8e3d0c3d1f23be8a177f3a380650ae627",
+      "url": "packages/gyro-mouse-1.0.1.zip",
+      "sha256": "e619e9e0c7acae04c748e489eabf92814ae9a95a534dff4515c55e1714b76fa5",
       "permissions": [
         "input"
       ]
@@ -35,17 +50,33 @@
     {
       "id": "live-view",
       "name": "实时画面",
-      "version": "1.0.2",
+      "version": "1.0.4",
       "platform": "phone",
       "icon": "🖥️",
       "description": "在手机上查看并触控电脑当前软件窗口",
       "entry": "com.qaq.voicebridge.plugins.live.LiveViewPlugin",
       "min_app_version": "0.6.1",
-      "url": "packages/live-view-1.0.2.zip",
-      "sha256": "0758de8af28662740660e549570715c82a63f8dd91cecae0e1fa739f31d86092",
+      "url": "packages/live-view-1.0.4.zip",
+      "sha256": "b1d3fce453f512a600e55eba0a9796cbfc183232cd3f1ac10435f9fa1c5eb3c6",
       "permissions": [
         "window",
         "input"
+      ]
+    },
+    {
+      "id": "phone-camera",
+      "name": "手机拍摄",
+      "version": "1.0.0",
+      "platform": "phone",
+      "icon": "📷",
+      "description": "用手机拍照或录像，发送到电脑当前窗口",
+      "entry": "com.qaq.voicebridge.plugins.camera.PhoneCameraPlugin",
+      "min_app_version": "0.6.1",
+      "url": "packages/phone-camera-1.0.0.zip",
+      "sha256": "81a46ca320efd810ffdbc790c8e6376cb4e6523b4e160ebf3da5c741fe5e6c29",
+      "permissions": [
+        "camera",
+        "microphone"
       ]
     }
   ]
