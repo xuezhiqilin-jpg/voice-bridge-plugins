@@ -1,9 +1,9 @@
 {
-  "version_code": 21,
-  "version_name": "0.8.0",
-  "url": "releases/android/voice-bridge-android-0.8.0-42f2dfa2.apk",
-  "sha256": "42f2dfa21c4f02eaeba66fc7ba9d439c79b296d544ffb45ede261a419ed6ac63",
-  "notes": "新增：\n- 手机麦克风上屏设为默认，支持修改触发按键和按住/点击说话\n- 首次连接支持 6 位配对码，新增首次使用引导与连接诊断\n- 手机拍摄拆分为独立手机插件，插件页支持下载、开关与删除\n优化：\n- Windows 电脑端迁移为 Rust 原生内核，发布包解压即用\n- 设置页按模块重新整理，正式版只保留常用开关\n- 实时语音输入合并草稿并缩短发送间隔，输入更跟手\n修复：\n- 修复卡片、菜单空指针崩溃与快速切窗口、实时输入的回退问题\n注意：\n- 旧版 Windows Python 后端已移除，Windows 请使用新版发布包；macOS 继续使用原后端\n- 手机麦克风首次使用需允许管理员授权并安装 VB-Audio Virtual Cable",
+  "version_code": 23,
+  "version_name": "0.9.1",
+  "url": "releases/android/voice-bridge-android-0.9.1-d90649ce.apk",
+  "sha256": "d90649ceb016ff29c7a9815769285fd6d28837f6a4086b4b504412f70ba6c0f8",
+  "notes": "新增：\n- 手机端支持“AI 操作鼠标键盘”插件：语音输入直接交给电脑端 AI 执行，可查看任务状态、暂停、继续或取消\n- 电脑端支持“AI 操作鼠标键盘”插件：桌面显示可拖动悬浮小球和自动气泡，支持暂停与继续\n- 手机端底部语音按钮改为居中圆形动效按钮\n- 电脑端新增窗口、输入框焦点和媒体播放状态监听，以及任务耗时和模型用量日志\n优化：\n- 电脑端本地操作与验收改为事件驱动，状态变化后立即继续，明显缩短任务耗时\n- 支持批量执行任务步骤和本地复核，减少反复请求模型\n- 键盘文本输入改为模拟按键逐字输入，不再使用粘贴快捷键\n- 插件执行支持携带参数并等待电脑回执，连接断开时自动提示\n修复：\n- 修复任务中断后从头重新执行、没有从当前步骤继续的问题\n- 修复媒体播放控制不生效和搜索框重复输入文字的问题\n注意：\n- “AI 操作鼠标键盘”插件需要手机端 v0.9.0 及以上、电脑端 v1.5.0 及以上，并在电脑端配置 DeepSeek API Key",
   "source_base": "https://raw.githubusercontent.com/xuezhiqilin-jpg/voice-bridge-plugins/main",
   "mirrors": [
     "https://gh-proxy.com/",
