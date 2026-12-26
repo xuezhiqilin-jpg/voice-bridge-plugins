@@ -3,12 +3,12 @@
     {
       "id": "ai-mouse-keyboard",
       "name": "AI 操作鼠标键盘（电脑端）",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "platform": "pc",
       "icon": "🖱️",
       "description": "把手机发来的语音任务交给本机 AI 鼠标键盘引擎，用悬浮小球和气泡显示进度，默认用 DeepSeek（可选本机 OpenAI 兼容模型）自动操作电脑",
-      "url": "packages/ai-mouse-keyboard-pc-1.0.24.zip",
-      "sha256": "809df7bcfc1623c9201c20ff77166408930111e0ceff1c905e48751b844bd9fe",
+      "url": "packages/ai-mouse-keyboard-pc-1.0.25.zip",
+      "sha256": "136365176df813c5e06f1450c2b023e1a573fdf3695e942de5cf7ccb075d80de",
       "min_pc_version": "1.5.0",
       "permissions": [
         "input",
@@ -50,14 +50,14 @@
     {
       "id": "ai-mouse-keyboard",
       "name": "AI 操作鼠标键盘",
-      "version": "1.0.24",
+      "version": "1.0.25",
       "platform": "phone",
       "icon": "🖱️",
       "description": "开启后用手机输入法语音直接和电脑端 AI 对话，桌面显示悬浮小球和气泡",
       "entry": "com.qaq.voicebridge.plugins.aimouse.AiMouseKeyboardPlugin",
       "min_app_version": "0.9.0",
-      "url": "packages/ai-mouse-keyboard-phone-1.0.24.zip",
-      "sha256": "0e30f7b70ddb8df33ed870e4aa87bf608f87a4c8b1f6e990706fbdab34b59672",
+      "url": "packages/ai-mouse-keyboard-phone-1.0.25.zip",
+      "sha256": "426557f4039115fc8216dad5f8dafd5f15094817111e810bb9fbfabe1a169b3e",
       "permissions": []
     },
     {
